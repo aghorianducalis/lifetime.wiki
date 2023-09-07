@@ -4,7 +4,7 @@
 
 ## Schema (PostgreSQL)
 
-```
+```sql
 create table if not exists users
 (
     id                uuid         not null
