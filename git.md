@@ -1,6 +1,6 @@
 # git
 
-## Flow 
+## Rebase 
 
 https://medium.com/singlestone/a-git-workflow-using-rebase-1b1210de83e5
 
@@ -100,3 +100,7 @@ git cherry-pick backup/RM-5025
 git push -f
 ```
 
+## Merge
+
+Merge conflicts
+https://www.simplilearn.com/tutorials/git-tutorial/merge-conflicts-in-git
