@@ -1,4 +1,3 @@
-# git
 
 ## Task flow
 
@@ -23,6 +22,18 @@ git push
 # or 
 git push -f
 ```
+
+
+## Commit message
+
+Write comments according to 7 rules:
+https://cbea.ms/git-commit/#seven-rules
+
+## Merge
+
+Merge conflicts
+https://www.simplilearn.com/tutorials/git-tutorial/merge-conflicts-in-git
+
 
 ## Rebase 
 
@@ -71,7 +82,7 @@ git rebase --interactive release/v1.4.0
 git push origin %mr_branch_name%:%mr_branch_name%
 ```
 
-## Rebase in other branch
+### Rebase in other branch
 You need to cherry-pick your commits from one branch to another.
 
 Create a new branch from the target branch.
@@ -100,9 +111,3 @@ git reset --hard upstream/release/v1.4.0
 git cherry-pick backup/RM-5025
 git push -f
 ```
-
-## Merge
-
-Merge conflicts
-https://www.simplilearn.com/tutorials/git-tutorial/merge-conflicts-in-git
-
