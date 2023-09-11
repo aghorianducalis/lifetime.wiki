@@ -1,19 +1,7 @@
 # git
 
-## Rebase 
-
-https://medium.com/singlestone/a-git-workflow-using-rebase-1b1210de83e5
-
-```git
-git rebase --interactive %parent_branch%
-git rebase --continue
-
-git push origin %your_branch%
-# or, if there is MR already
-git push --force origin %your_branch%
-```
-
 ## Task flow
+
 * Fork from Github/GitLab => original
 * add remote … => upstream
 
@@ -36,8 +24,21 @@ git push
 git push -f
 ```
 
-## Rebase
-перед ребейзом завжди роби бекап локально, тому що можна втратити код 
+## Rebase 
+
+https://medium.com/singlestone/a-git-workflow-using-rebase-1b1210de83e5
+
+```git
+git rebase --interactive %parent_branch%
+git rebase --continue
+
+git push origin %your_branch%
+# or, if there is MR already
+git push --force origin %your_branch%
+```
+
+
+Перед ребейзом завжди роби бекап локально, тому що можна втратити код 
 
 ```git
 git checkout -b backup/%your_branch%
