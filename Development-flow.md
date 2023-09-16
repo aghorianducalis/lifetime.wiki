@@ -20,6 +20,12 @@ art test --filter Client.*CityController.*indexCities
 
 ## git
 
+### Links
+
+https://git-scm.com/docs/git-rebase 
+<br>
+https://www.atlassian.com/git/tutorials/rewriting-history/git-rebase 
+
 ### Task flow
 
 * Fork from Github/GitLab => original
