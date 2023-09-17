@@ -6,9 +6,13 @@ art migrate:fresh --seed --env testing
 php artisan optimize:clear
 php artisan queue:restart
 
-art migrate:fresh --seed --env testing && art optimize:clear && art queue:restart
+php artisan migrate:fresh --seed --env testing && art optimize:clear && art queue:restart
 
-art test --filter Client.*CityController.*indexCities
+php artisan test --filter Feature.*.test_index*
+```
+Use `--coverage` option to detect the execution time:
+```bash
+php artisan --coverage 
 ```
 
 * Avoid setUp(), initialize local variables in test functions instead.
